@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.botao {
+  margin: 20px;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #202326;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.botao:hover {
+  background-color: #222426;
+}
+
+body {
+    background-image: url('img/fb04d-men-in-black-3.jpg'); /* caminho da sua imagem */
+    background-size: cover;             /* cobre toda a tela */
+    background-repeat: no-repeat;       /* não repete */
+    background-position: center center; /* centraliza */
+    height: 100vh;                      /* altura da tela inteira */
+    margin: 0;                          /* remove margens padrão */
+}
+.cabecalho_imagem_div {
+  background-color: black;
+  padding: 20px;
+  margin-left: 30%;
+  margin-right: 30%;
+  text-align: center;
+  border-radius: 40%;
+}
+
+.cabecalho_titulo {
+    text-align: center;
+    color: white;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.item {
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.item img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.9s ease;
+}
+
+.item:hover img {
+  transform: scale(1.1);
+}
+
+.item button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
